@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-06T10:33:35.155703+00:00",
+  "generated_at": "2026-12-07T11:45:28.380378+00:00",
   "username": "AliceJump",
   "public_repos": 66,
   "followers": 24,
   "following": 3,
-  "stars": 909,
-  "forks": 75,
+  "stars": 910,
+  "forks": 76,
   "top_languages": [
     {
       "name": "Python",
-      "bytes": 24387099,
-      "percent": 66.03
+      "bytes": 24397722,
+      "percent": 65.66
     },
     {
       "name": "C++",
-      "bytes": 3293163,
-      "percent": 8.92
+      "bytes": 3504533,
+      "percent": 9.43
     },
     {
       "name": "Kotlin",
       "bytes": 2875662,
-      "percent": 7.79
+      "percent": 7.74
     },
     {
       "name": "JavaScript",
       "bytes": 1574861,
-      "percent": 4.26
+      "percent": 4.24
     },
     {
       "name": "TypeScript",
       "bytes": 1076599,
-      "percent": 2.91
+      "percent": 2.9
     },
     {
       "name": "C#",
       "bytes": 1063721,
-      "percent": 2.88
+      "percent": 2.86
     }
   ]
 }
